@@ -1,0 +1,3 @@
+# Welcome to the Blue-Tooth-Speaker wiki!
+###Engineered by Zak
+My midterm project will be an attempting to make a bluetooth enabled speaker. For this project I will be using a RN-52 Bluetooth Audio Module purchased from sparkfun.com and for the speakers I will be using a Mini Metal Speaker (8ohm .5w) purchased from adafruit.com. I will be powering both the bluetooth module and the speakers using an Arduino UNO and then by pairing my phone to the bluetooth module I will be able to play music from my phone. 
